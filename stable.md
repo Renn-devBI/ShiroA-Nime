@@ -1,11 +1,10 @@
-# 3.2.6
+# 3.2.7
 
-## ShiroA v3.2.6 Release Notes
+## ShiroA v3.2.7 Release Notes
 
-PC_VERSION: v1.3.2
+PC_VERSION: v1.3.3
 
-- Multi-Device Watch Party Merging: Logging in with the same AniList account on Android + PC shows a single combined member card displaying both PC & Smartphone badges instead of duplicate profile spam, with per-device host preservation and voice anti-echo filtering
-- Guest Watch Party Access Control: Guest Mode can stream anime and join Live Rooms freely across Android and Web/PC, while creating a room now enforces AniList authentication (`LOGIN_REQUIRED`)
-- Watch Party Episode & Source/Server Sync Fix: Fixed 5 cross-platform sync bugs across Server, Android, and Web/PC (normalized episode matching, in-place episode switching without dropping the WebSocket room, continuous episode/source/server propagation in `wp_state`/heartbeat, and queued seek/play sync on video ready)
-- Gateway Discovery Failover: Improved automatic `shiromanga.my.id` gateway/port discovery and retry handling when VPS port 2223 or primary domains change
-- Includes PC Desktop release `ShiroA-PC-v1.3.2.exe` & `ShiroA-PC.exe` (Web UI v3.2.6) and all 5 Android release APKs
+- Watch Party Host Preservation & Seamless Episode Switching: Added a 90s server Host reconnect grace period (`ownerUserId` restore), eliminated Next.js App Router room disconnects during PC episode changes, fixed WebSocket keepalive resets on traffic, and improved Rust gateway WebSocket upgrade tunneling
+- Cross-Platform Source & Server Sync Fix: Normalized anime source identifiers (`ShiroA - OtakuDesu` <-> `otakudesu`) to stop source-reload loops, prevented premature `initPlayer()` playback of the old episode in Android `ExoplayerView` while switching episodes, removed invalid cross-platform server name errors, and silently auto-reconnected `NOT_IN_ROOM`
+- PC Splash Screen UI & Donate Update: Fixed PC `.exe` splash screen version (`v1.3.3`), embedded high-res ShiroA logo + custom dark violet pill progress bar, and updated Android & PC donate links to `https://saweria.co/rennshiro`
+- Retains all v3.2.6 multi-device Watch Party merging (`PC + HP` badges in 1 card), Guest streaming + login-gated room creation, and `shiromanga.my.id` gateway failover
