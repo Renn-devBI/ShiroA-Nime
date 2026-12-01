@@ -1,14 +1,11 @@
-# 3.2.5
+# 3.2.6
 
-## ShiroA v3.2.5 Release Notes
+## ShiroA v3.2.6 Release Notes
 
-- Real-Time Watch Party (Nobar) via WebSocket: Create public or private Watch Party rooms with shareable 6-character codes, join active public lobbies, switch between Host-Only and Collaborative playback controls, synchronize Play/Pause/Seek/Episode with heartbeat drift correction, and chat live directly inside the video player
-- Cloud Watch History & `.sani` Cloud Backup/Restore: Automatically sync exact episode resume timestamps across devices tied to your AniList/MAL/Discord account with newest-timestamp conflict resolution, plus 1-tap encrypted `.sani` settings & progress backup/restore in Data Settings
-- 2-Tier Smart Source Auto-Failover: Automatically recovers from stream, server, decoder, or network playback errors by failing over first to alternative servers/extractors on the current source and then across built-in anime sources, resuming seamlessly at the exact playback timestamp
-- Automatic Episode Filler/Canon Detection & OP/ED Theme Preview: Automatically scrapes AnimeFillerList alongside Jikan metadata to display localized Manga Canon, Anime Canon, Mixed, and Filler badges on episode lists, and adds an in-app AnimeThemes Opening/Ending preview player inside Anime Info
-- MKV / Torrent Multi-Sub Dissection & Pre-Load Translation Gate: Automatically selects English subtitle tracks when your target language is absent on MKV/Torrent multi-sub streams, dissects ASS/SSA/SRT/VTT packets to bypass untranslated LibASS overlays, and pre-loads translations via Dual Engine (AI Anime Context or Standard Fast) before playback starts to minimize subtitle delay
-- Global Live Room Directory & Watch Party Stability: Browse and search active Watch Party rooms (Host - Public/Private/count) from Home Search below Studio, enter room codes for Private lobbies, and includes the Watch Party main-thread heartbeat crash fix
-- ASS/MKV Auto-Translate Pipeline Fix: Disables native LibASS overlay interception and routes extracted subtitle cues directly through `SubtitleParser.Factory` pre-translation for both Standard Fast and AI Anime Translate engines
-- Dedicated Offline Novel Tab & Local Cross-Format Relations: Splits Offline Mode into separate Anime, Local, Manga, and Novel tabs while automatically linking downloaded cross-format adaptations (`Local Download • Anime` / `Manga` / `Novel`) in Media Info even offline
-- Built-in Novel Domain Manager & Auto-Replace Failover: Configure custom domains for NovelDex, FreeWebNovel, NovelFire, and SlashRealm, open Mozilla-protected browser verification (`CookieCatcher`), and automatically switch to live mirror domains on HTTP/network failure
-- Retains all v3.2.4 security, hierarchical Developer/Admin/Moderator controls, webhook-free builds, broadcast announcements, and background release-tag updater features
+PC_VERSION: v1.3.2
+
+- Multi-Device Watch Party Merging: Logging in with the same AniList account on Android + PC shows a single combined member card displaying both PC & Smartphone badges instead of duplicate profile spam, with per-device host preservation and voice anti-echo filtering
+- Guest Watch Party Access Control: Guest Mode can stream anime and join Live Rooms freely across Android and Web/PC, while creating a room now enforces AniList authentication (`LOGIN_REQUIRED`)
+- Watch Party Episode & Source/Server Sync Fix: Fixed 5 cross-platform sync bugs across Server, Android, and Web/PC (normalized episode matching, in-place episode switching without dropping the WebSocket room, continuous episode/source/server propagation in `wp_state`/heartbeat, and queued seek/play sync on video ready)
+- Gateway Discovery Failover: Improved automatic `shiromanga.my.id` gateway/port discovery and retry handling when VPS port 2223 or primary domains change
+- Includes PC Desktop release `ShiroA-PC-v1.3.2.exe` & `ShiroA-PC.exe` (Web UI v3.2.6) and all 5 Android release APKs
