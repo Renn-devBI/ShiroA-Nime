@@ -2,9 +2,8 @@
 
 ## ShiroA v3.2.7 Release Notes
 
-PC_VERSION: v1.3.3
-
-- Watch Party Host Preservation & Seamless Episode Switching: Added a 90s server Host reconnect grace period (`ownerUserId` restore), eliminated Next.js App Router room disconnects during PC episode changes, fixed WebSocket keepalive resets on traffic, and improved Rust gateway WebSocket upgrade tunneling
-- Cross-Platform Source & Server Sync Fix: Normalized anime source identifiers (`ShiroA - OtakuDesu` <-> `otakudesu`) to stop source-reload loops, prevented premature `initPlayer()` playback of the old episode in Android `ExoplayerView` while switching episodes, removed invalid cross-platform server name errors, and silently auto-reconnected `NOT_IN_ROOM`
-- PC Splash Screen UI & Donate Update: Fixed PC `.exe` splash screen version (`v1.3.3`), embedded high-res ShiroA logo + custom dark violet pill progress bar, and updated Android & PC donate links to `https://saweria.co/rennshiro`
-- Retains all v3.2.6 multi-device Watch Party merging (`PC + HP` badges in 1 card), Guest streaming + login-gated room creation, and `shiromanga.my.id` gateway failover
+- Watch Party Stability & Host Protection: Host permissions remain intact when switching episodes or recovering from temporary connection drops, preventing accidental host transfers or kicked sessions
+- Cross-Platform Episode, Source & Server Sync: Switching episodes and video sources now stays smoothly synchronized across devices without repeating the previous episode or looping source reloads
+- Multi-Device Account Merging: Signing in with the same AniList account across Android and PC displays a single member card with device indicators and prevents voice echo
+- Guest Mode Watch Party Access: Guest users can stream anime and join Live Rooms freely while creating a room requires signing in with AniList
+- Refreshed PC Launcher Visuals: Improved startup splash screen design with smooth loading progress and crisp app logo
