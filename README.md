@@ -26,7 +26,7 @@ Paket APK terkompilasi tersedia berdasarkan arsitektur CPU perangkat:
    - **Novel**: Web scraper novel multifumber (Noveldex, dll.), parsing teks bersih tanpa entitas JSON/HTML bocor, pre-buffering 5 bab otomatis, dan Text-To-Speech (TTS) multibahasa yang sinkron dengan preferensi pengguna.
 
 3. **Sinkronisasi Gateway & Failover Otomatis**
-   Menggunakan arsitektur multi-gateway VPS (Port 2223 dan reverse proxy HTTPS) yang tahan gangguan. Jika domain utama bermasalah, aplikasi beralih secara dinamis ke gateway cadangan.
+   Menggunakan arsitektur multi-gateway HTTPS yang tahan gangguan. Jika gateway utama bermasalah, aplikasi beralih secara dinamis ke gateway cadangan.
 
 4. **Komunitas, Komentar & Forum Diskusi Pribadi**
    Dukungan sistem komentar terpusat dengan otentikasi AniList, thread balasan berjenjang, voting, dan notifikasi real-time.
