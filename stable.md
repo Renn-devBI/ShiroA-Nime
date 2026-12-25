@@ -1,12 +1,11 @@
-# 3.3.0-SH782.Beta
+# 3.3.1-SH849.Beta
 
-## ShiroA v3.3.0-SH782.Beta Release Notes
+## ShiroA v3.3.1-SH849.Beta Release Notes
 
-- Android TV Support: Fixed Android TV launcher visibility so ShiroA appears properly on TV home screens
-- Connect TV Remote: Added encrypted local Wi-Fi phone-to-TV remote control with 6-digit pairing code, D-pad, media playback buttons, and text input for TV
-- Network, DNS & TV Settings: Added a dedicated Network, DNS & TV section keeping all 13 built-in DoH providers intact while adding Custom DoH support with live DNS latency testing and SOCKS5 Proxy controls
-- Reorganized Settings Menu: Grouped settings into clear sections (Account & Appearance, Network & Devices, Media & Extensions, System & Support) for faster navigation
-- Screen Layout & Media Options: Added Screen layout preference (Auto, Phone, Tablet, TV), Blur 18+ covers toggle, and Preload next episode option in Player Settings
-- Diagnostic Log Export: Added an Export diagnostic logs option in About settings to help troubleshoot issues easily
-- Manga Status Compatibility: Added support for Dropped and Upcoming status mapping for broader compatibility
-- Account Security Verification: Added CAPTCHA verification and password reset code request support in Account settings
+- Performance Improvements: Eliminated bottlenecks when loading extensions, scanning downloads, syncing favourites, and matching local episodes or chapters
+- Offline Mode & Cache Fallback: Added a Use Offline Cache option on the offline screen and improved catalog fallback handling so cached lists stay accessible when AniList is unavailable
+- AniList Account & API Updates: Added named IANA timezone picker with search, follow requests with optional notes, custom list reordering and deletion, and accurate next-airing episode detection
+- Extension Management Upgrades: Added orphaned extension detection with signing-key verification, preserved source order when dragging during search, and dynamic language filters based on active repositories
+- Comic Archive Support: Added native CBR and CB7 comic reading alongside faster CBZ opening with a black comic reader background
+- 1DM Download Integration: Added 1DM SDK support to send anime videos together with selected subtitles and audio tracks directly into ShiroA folders
+- Stability Fixes: Remembered subscription sources by name across extension updates, preserved season picker selection, refreshed episode/chapter progress immediately after clearing stored progress, and improved manga page preloading
