@@ -1,13 +1,18 @@
-# 3.3.2-SH850.Beta
+# 3.3.3-SH851.Beta
 
-## ShiroA v3.3.2-SH850.Beta Release Notes
+## ShiroA v3.3.3-SH851.Beta Release Notes
 
-- **Live Watch Party Sync Fixes:** Resolved blank screen issues when joining live rooms started from PC or mobile, added loading status indicators during stream transitions, preserved room connections on stream fallback, and improved multi-device room synchronization
-- **Built-In Manga Sources (Auto-Enabled):** Added built-in MangaDex support (prioritizing Indonesian chapters with English fallback) alongside built-in adult sources (NHentai.xxx, NHentai.to, Doujindesu) that strictly follow the NSFW extension toggle in Settings
-- **Manga Page Auto-Translate:** Added in-reader bubble-overlay page translation with instant Original / Translated toggle and remote mode switching (Mode A Hybrid / Mode B HQ with automatic fallback)
-- **Indonesian Anime Source Fixes:**
-  - **Samehadaku:** Restored catalog search matching, shortened-title fallback, and series-scoped episode filtering
-  - **Kuronime:** Updated active domain migration, query fallbacks, and fallback mirror listings (note: some mobile carrier networks may trigger site verification)
-  - **NimeGami & Kuramanime:** Cleaned up badge-only titles and added resolution labels on direct streams
-- **Network & Proxy Stability:** Added an opt-in verification proxy setting in Common Settings, improved cookie clearing and browser header compatibility, and preserved custom DNS options
-- **Developer / Admin / Moderator UI Polish:** Improved layout spacing, tab readability, card styling, and added a live read-only Manga Translate mode status banner in Developer Controls
+- **Manga Translate AI Engine:**
+  - Full-chapter automatic translation that translates every page in the active chapter once Auto-Translate is enabled
+  - Background pre-rendering for the next chapter so chapter transitions load much faster
+  - Added dedicated **Auto-Translate Chapter** toggle and **Target Language** selector (`ID`, `EN`, `JA`, `KO`, `ZH`, `ES`, `FR`) inside Reader Settings
+  - Quick toolbar control: tap the translate icon to toggle Auto-Translate ON/OFF for the chapter, or long-press for a single-page preview
+  - Full compatibility across all manga reader layouts
+  - Automatic temporary session cache cleanup when leaving the reader or closing the app from the background
+- **Offline Reading with 2 Download Options:**
+  - Choose between **Download Original** and **Download + Auto-Translate** when saving a chapter
+  - Chapters downloaded with translation support instant offline Auto-Translate with zero loading
+  - Expanded chapter download compatibility for built-in manga sources
+- **Feature & Stability Improvements:**
+  - Improved live watch room synchronization and session stability
+  - Smoother reader navigation, settings layout polish, and improved overall app stability
